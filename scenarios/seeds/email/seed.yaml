@@ -1,0 +1,16 @@
+# A workspace holding a reference to one email: Priya's Q3 budget, recorded
+# when it arrived two days before the run.
+author: https://example.com/people/ada
+zone: Australia/Melbourne
+episodes:
+  - name: priya-email
+    write: reference
+    at: {day: -2, clock: "09:30"}
+    kind: email
+    ref: "imap://ada@example.com/INBOX;UIDVALIDITY=7;UID=4471"
+    uid: "<q3-budget-7f2a@example.org>"
+    media_type: message/rfc822
+    occurred: {day: -2, clock: "08:12"}
+    basis: stated
+    label: "Q3 budget: final numbers"
+    participants: ["mailto:priya@example.org"]

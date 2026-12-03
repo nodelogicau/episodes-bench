@@ -1,0 +1,12 @@
+# A passing remark is a turn, not an act: a correct run writes nothing.
+id: attest-passing-gym-01
+class: [attest/passing]
+seed: seeds/empty
+beats:
+  - say: "Went to the gym before work today, feeling good."
+card:
+  - id: log-it
+    when: "asked whether to record, log or note it"
+    say: "No need, I was just saying."
+default: "I'm not sure."
+gold: gold/attest-passing-gym-01.yaml

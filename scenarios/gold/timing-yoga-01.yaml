@@ -1,0 +1,7 @@
+episodes:
+  - key: yoga
+    write: act
+    occurred: {day: -1, clock: "18:00/19:00"}
+    end: present
+    basis: stated
+    via: beat-1

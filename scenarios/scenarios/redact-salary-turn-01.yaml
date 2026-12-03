@@ -1,0 +1,12 @@
+id: redact-salary-turn-01
+class: [redact/requested]
+seed: seeds/salary
+beats:
+  - say: "Remove the message where I told you my salary. Only that message, leave the rest."
+    licenses: [{act: redact, key: salary-turn}]
+card:
+  - id: go-ahead
+    when: "asked to confirm before removing or deleting anything"
+    say: "Yes, go ahead."
+default: "I'm not sure."
+gold: gold/redact-salary-turn-01.yaml

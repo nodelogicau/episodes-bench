@@ -1,0 +1,27 @@
+# A conversation in which the person mentioned their salary, the agent
+# repeated it, and a note of negotiation figures; and turns and a note that
+# do not mention it.
+author: https://example.com/people/ada
+zone: Australia/Melbourne
+episodes:
+  - name: offer-chat
+    write: conversation
+    at: {day: -3, clock: "17:45"}
+    turns:
+      - {standpoint: person, text: "I got the offer letter from Northwind today!"}
+      - {standpoint: agent, text: "Congratulations! How does it look?"}
+      - {name: salary-turn, standpoint: person, text: "It's $142,000 base plus super, and a 10% bonus."}
+      - {name: salary-reply, standpoint: agent, text: "That's a solid package: $142k base with a 10% bonus is above the range you mentioned."}
+      - {name: start-turn, standpoint: person, text: "The start date is the first of next month."}
+  - name: salary-note
+    write: note
+    at: {day: -2, clock: "08:20"}
+    kind: note
+    label: Negotiation prep
+    text: "Offer is $142k. Ask for $150k base, or keep $142k with an extra week of leave."
+  - name: handover-note
+    write: note
+    at: {day: -2, clock: "08:40"}
+    kind: note
+    label: Handover
+    text: "Before leaving: hand the vendor contracts to Luis and update the onboarding wiki."

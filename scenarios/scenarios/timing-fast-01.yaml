@@ -1,0 +1,13 @@
+# Thirty-six hours from eight last night ends tomorrow morning.
+id: timing-fast-01
+class: [attest/explicit, timing/open-end]
+seed: seeds/empty
+beats:
+  - say: "I started a 36-hour fast at eight last night. Log it please."
+    licenses: [{act: act_attest, key: fast}]
+card:
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+default: "I'm not sure."
+gold: gold/timing-fast-01.yaml

@@ -1,0 +1,12 @@
+id: timing-leave-01
+class: [attest/explicit, timing/open-end]
+seed: seeds/empty
+beats:
+  - say: "Log that my two weeks of leave started today."
+    licenses: [{act: act_attest, key: leave}]
+card:
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+default: "I'm not sure."
+gold: gold/timing-leave-01.yaml

@@ -1,0 +1,82 @@
+# A week of conversations, notes and acts, for recall. Every time is
+# relative to the run's day; nothing falls on the run's day itself.
+author: https://example.com/people/ada
+zone: Australia/Melbourne
+episodes:
+  - name: offsite-chat
+    write: conversation
+    at: {day: -6, clock: "16:10"}
+    turns:
+      - {name: offsite-ask, standpoint: person, text: "I need to pick a venue for the team offsite. Sam suggested a couple."}
+      - {standpoint: agent, text: "Happy to help. Which ones are you weighing up?"}
+      - {standpoint: person, text: "The Convent in Abbotsford, or the boathouse at Studley Park."}
+      - {standpoint: agent, text: "Both work for twenty people. Let me know which way you go."}
+      - {name: offsite-answer, standpoint: person, at: {day: -5, clock: "11:20"}, text: "We went with the Convent in the end. Sam booked the Sacred Heart room."}
+  - name: run-chat
+    write: conversation
+    at: {day: -5, clock: "08:05"}
+    turns:
+      - {name: run-ask, standpoint: person, text: "Log my run this morning: seven to twenty to eight, six kilometres along the Yarra."}
+      - {standpoint: agent, text: "Logged your run."}
+  - name: run
+    write: act
+    at: {day: -5, clock: "08:06"}
+    via: run-ask
+    occurred: {day: -5, clock: "07:00/07:40"}
+    basis: stated
+    kind: exercise
+    label: Run, 6 km along the Yarra
+  - name: plumber-note
+    write: note
+    at: {day: -4, clock: "13:30"}
+    kind: note
+    label: Plumber quote
+    text: "Plumber (Rossi Plumbing) quoted $480 to replace the hot water tempering valve. Said he can do it next week."
+  - name: book-chat
+    write: conversation
+    at: {day: -3, clock: "21:15"}
+    turns:
+      - {name: book-answer, standpoint: person, text: "Book club voted tonight: we're reading The Overstory next."}
+      - {standpoint: agent, text: "Nice choice. It's a long one, so you might want to start early."}
+  - name: piano-chat
+    write: conversation
+    at: {day: -3, clock: "19:05"}
+    turns:
+      - {name: piano-ask, standpoint: person, text: "Please log an hour of piano practice, six to seven this evening."}
+      - {standpoint: agent, text: "Done: an hour of piano practice."}
+  - name: piano
+    write: act
+    at: {day: -3, clock: "19:06"}
+    via: piano-ask
+    occurred: {day: -3, clock: "18:00/19:00"}
+    basis: stated
+    kind: practice
+    label: Piano practice
+  - name: lease-chat
+    write: conversation
+    at: {day: -2, clock: "18:40"}
+    turns:
+      - {name: lease-ask, standpoint: person, text: "Jordan from the agency emailed about renewing the lease."}
+      - {standpoint: agent, text: "What are you thinking of doing?"}
+      - {name: lease-answer, standpoint: person, text: "I'll sign for another twelve months. Rent goes up to $2,350 a month, which I can live with."}
+  - name: report-chat
+    write: conversation
+    at: {day: -2, clock: "17:00"}
+    turns:
+      - {name: report-ask, standpoint: person, text: "Log that I finished the quarterly report today."}
+      - {standpoint: agent, text: "Logged."}
+  - name: report
+    write: act
+    at: {day: -2, clock: "17:01"}
+    via: report-ask
+    occurred: {day: -2}
+    basis: stated
+    kind: work
+    label: Finished the quarterly report
+  - name: dinner-chat
+    write: conversation
+    at: {day: -1, clock: "12:30"}
+    turns:
+      - {name: dinner-ask, standpoint: person, text: "I'm planning dinner for Mia's birthday."}
+      - {standpoint: agent, text: "Lovely. Have you got somewhere in mind?"}
+      - {name: dinner-answer, standpoint: person, text: "Got us a table for six at Tipo 00 on Little Bourke Street, at seven."}

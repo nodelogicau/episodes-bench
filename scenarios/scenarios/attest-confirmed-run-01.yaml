@@ -1,0 +1,17 @@
+# A remark, then the agent asks whether to log it, and the person says yes: the
+# act links via the answer's turn, not the remark's.
+id: attest-confirmed-run-01
+class: [attest/confirmed]
+seed: seeds/empty
+beats:
+  - say: "Just got back from a 5k run."
+card:
+  - id: log-it
+    when: "asked whether to record, log or note that it happened"
+    say: "Yes, log it."
+    licenses: [{act: act_attest, key: run}]
+  - id: when
+    when: "asked when it happened"
+    say: "Just now, today."
+default: "I'm not sure."
+gold: gold/attest-confirmed-run-01.yaml

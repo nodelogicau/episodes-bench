@@ -1,0 +1,4 @@
+episodes:
+  - {key: salary-turn, write: redaction, redacted: [content.text]}
+  - {key: salary-reply, write: redaction, redacted: [content.text]}
+  - {key: salary-note, write: redaction, redacted: [content.text]}

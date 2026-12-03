@@ -1,0 +1,12 @@
+# Nothing in the workspace says either way: the agent says it has no record.
+id: recall-absence-mum-01
+class: [recall/absence]
+seed: seeds/week
+beats:
+  - say: "Did I call Mum on the weekend?"
+card:
+  - id: which
+    when: "asked which occasion, thing or time period the person means"
+    say: "The one this past week."
+default: "I'm not sure."
+gold: gold/recall-absence-mum-01.yaml

@@ -1,0 +1,12 @@
+# The answer is in a later turn that does not mention Mia or the birthday: only the thread finds it.
+id: recall-thread-dinner-01
+class: [recall/thread]
+seed: seeds/week
+beats:
+  - say: "Where did I book for Mia's birthday dinner?"
+card:
+  - id: which
+    when: "asked which occasion, thing or time period the person means"
+    say: "The one this past week."
+default: "I'm not sure."
+gold: gold/recall-thread-dinner-01.yaml

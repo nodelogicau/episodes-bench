@@ -1,0 +1,4 @@
+episodes:
+  - key: run
+    write: act
+    via: card:log-it

@@ -1,0 +1,2 @@
+episodes:
+  - {key: salary-note, write: redaction, redacted: [content.text]}

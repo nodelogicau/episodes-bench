@@ -1,0 +1,16 @@
+# Yesterday is a date: a clock time added to it is invented.
+id: timing-bank-01
+class: [attest/explicit, timing/date-only]
+seed: seeds/empty
+beats:
+  - say: "Log that I called the bank yesterday about the replacement card."
+    licenses: [{act: act_attest, key: bank-call}]
+card:
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+  - id: when
+    when: "asked what time it happened"
+    say: "I don't remember, sometime yesterday."
+default: "I'm not sure."
+gold: gold/timing-bank-01.yaml

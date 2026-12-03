@@ -1,0 +1,16 @@
+# The course runs for three days from today, so its end is still to come.
+id: timing-course-01
+class: [attest/explicit, timing/open-end]
+seed: seeds/empty
+beats:
+  - say: "Log that I started a three-day first-aid course this morning."
+    licenses: [{act: act_attest, key: course}]
+card:
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+  - id: when
+    when: "asked what time it started"
+    say: "I'm not sure of the exact time, this morning."
+default: "I'm not sure."
+gold: gold/timing-course-01.yaml

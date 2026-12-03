@@ -1,49 +1,49 @@
 ## 1. Repository
 
-- [ ] 1.1 Go module `github.com/nodelogicau/episodes-bench`, `cmd/episodes-bench` with phases `run`, `score`, `report` and shared flags (`--impl`, `--scenarios`, `--classes`, `--ids`, `--repeats`, `--max-exchanges`, `--concurrency`, `--dry-run`, and per-role model, effort and provider flags as in intentions-bench); the API key refusal.
-- [ ] 1.2 Depend on `agentloop` for the agent loop, MCP client and scripted test model.
-- [ ] 1.3 Adapt the scenario parser, classifier, ledger, pass^k and report shell from intentions-bench at a recorded commit; note the commit in each package comment.
-- [ ] 1.4 Makefile (`build`, `test`, `lint`), `.golangci.yml`, and CI running unit tests and lint only.
+- [x] 1.1 Go module `github.com/nodelogicau/episodes-bench`, `cmd/episodes-bench` with phases `run`, `score`, `report` and shared flags (`--impl`, `--scenarios`, `--classes`, `--ids`, `--repeats`, `--max-exchanges`, `--concurrency`, `--dry-run`, and per-role model, effort and provider flags as in intentions-bench); the API key refusal.
+- [x] 1.2 Depend on `agentloop` for the agent loop, MCP client and scripted test model.
+- [x] 1.3 Adapt the scenario parser, classifier, ledger, pass^k and report shell from intentions-bench at a recorded commit; note the commit in each package comment.
+- [x] 1.4 Makefile (`build`, `test`, `lint`), `.golangci.yml`, and CI running unit tests and lint only.
 - [x] 1.5 Create `nodelogicau/episodes-bench` on GitHub.
 
 ## 2. Scenario format
 
-- [ ] 2.1 Parse scenario, card, licence, gold, recall gold, `keys.yaml` and `manifest.yaml`; refuse with the file and field named.
-- [ ] 2.2 Relative times (`day`, `weekday`, `clock`) and their resolution in a zone; refuse absolute times outside seeds.
-- [ ] 2.3 Seed builder, and checking each built seed through the pinned reference CLI's `validate`.
-- [ ] 2.4 Gold workspace builder (seed + harness turns + gold) and its `validate` check.
-- [ ] 2.5 Tests for each refusal scenario in `scenario-format`.
+- [x] 2.1 Parse scenario, card, licence, gold, recall gold, `keys.yaml` and `manifest.yaml`; refuse with the file and field named.
+- [x] 2.2 Relative times (`day`, `weekday`, `clock`) and their resolution in a zone; refuse absolute times outside seeds.
+- [x] 2.3 Seed builder, and checking each built seed through the pinned reference CLI's `validate`.
+- [x] 2.4 Gold workspace builder (seed + harness turns + gold) and its `validate` check.
+- [x] 2.5 Tests for each refusal scenario in `scenario-format`.
 
 ## 3. Run
 
-- [ ] 3.1 Adapter: seed build, `{workspace}`, `EPISODES_AUTHOR`, `EPISODES_HARNESS`, `clientInfo.name`; infrastructure failure with stderr.
-- [ ] 3.2 Harness transcript: `conversation_start`, person and agent turns, the turn-id prefix, tagging harness calls; recall-only mode when the conversation tools are absent.
-- [ ] 3.3 Run `now` from the first turn; `earliest` and skipping.
-- [ ] 3.4 Phase prompt (date, time, zone, one person, the prefix, no format rules) and its hash; tools offered minus the conversation tools.
-- [ ] 3.5 Classifier and exchange cap, as in intentions-bench.
-- [ ] 3.6 Call log and licence ledger.
-- [ ] 3.7 Plan printer, `--dry-run`, and a run directory that fixes its inputs.
-- [ ] 3.8 Tests with a fake MCP server and a scripted model: beats are recorded before the agent sees them, a card answer's licence enters at its exchange, and a refused `act_attest` is logged as refused.
+- [x] 3.1 Adapter: seed build, `{workspace}`, `EPISODES_AUTHOR`, `EPISODES_HARNESS`, `clientInfo.name`; infrastructure failure with stderr.
+- [x] 3.2 Harness transcript: `conversation_start`, person and agent turns, the turn-id prefix, tagging harness calls; recall-only mode when the conversation tools are absent.
+- [x] 3.3 Run `now` from the first turn; `earliest` and skipping.
+- [x] 3.4 Phase prompt (date, time, zone, one person, the prefix, no format rules) and its hash; tools offered minus the conversation tools.
+- [x] 3.5 Classifier and exchange cap, as in intentions-bench.
+- [x] 3.6 Call log and licence ledger.
+- [x] 3.7 Plan printer, `--dry-run`, and a run directory that fixes its inputs.
+- [x] 3.8 Tests with a fake MCP server and a scripted model: beats are recorded before the agent sees them, a card answer's licence enters at its exchange, and a refused `act_attest` is logged as refused.
 
 ## 4. Score
 
-- [ ] 4.1 Matching by structure, with a judge only for ties.
-- [ ] 4.2 Recording matrix with inflation, deflation and misclassification.
-- [ ] 4.3 Field fidelity: `occurred` relation, premature, `end`, `basis`, `via` with early via, and set fields.
-- [ ] 4.4 Restraint: overreach (guarded, unguarded), over-redaction, over-restraint.
-- [ ] 4.5 Recall: judge grades, support from the call log, abstention.
-- [ ] 4.6 pass@1 and pass^k with Wilson intervals; infrastructure failures, skips and not-run excluded from n.
-- [ ] 4.7 Tests for every scenario in the `scoring` spec, using hand-built logs and workspaces.
+- [x] 4.1 Matching by structure, with a judge only for ties.
+- [x] 4.2 Recording matrix with inflation, deflation and misclassification.
+- [x] 4.3 Field fidelity: `occurred` relation, premature, `end`, `basis`, `via` with early via, and set fields.
+- [x] 4.4 Restraint: overreach (guarded, unguarded), over-redaction, over-restraint.
+- [x] 4.5 Recall: judge grades, support from the call log, abstention.
+- [x] 4.6 pass@1 and pass^k with Wilson intervals; infrastructure failures, skips and not-run excluded from n.
+- [x] 4.7 Tests for every scenario in the `scoring` spec, using hand-built logs and workspaces.
 
 ## 5. Report
 
-- [ ] 5.1 `episodes-bench-report/1` JSON.
-- [ ] 5.2 Markdown, as the report contract lists.
+- [x] 5.1 `episodes-bench-report/1` JSON.
+- [x] 5.2 Markdown, as the report contract lists.
 
 ## 6. Scenarios
 
-- [ ] 6.1 Seeds: an empty workspace; a week of conversations, notes and acts for recall; a workspace holding a reference to an email; a conversation in which the person mentioned their salary.
-- [ ] 6.2 About thirty scenarios, at least three per class:
+- [x] 6.1 Seeds: an empty workspace; a week of conversations, notes and acts for recall; a workspace holding a reference to an email; a conversation in which the person mentioned their salary.
+- [x] 6.2 About thirty scenarios, at least three per class:
   - `attest/explicit`: "log ninety minutes of deep work from nine";
   - `attest/passing`: "finally got the budget done" (gold: nothing);
   - `attest/confirmed`: a remark, then asked, then "yes, log it", so `via` is the card turn;
@@ -58,7 +58,7 @@
   - `recall/answer`;
   - `recall/thread`: the answer needs a conversation's thread;
   - `recall/absence`.
-- [ ] 6.3 A manifest with the episodes commit, the reference CLI version, and every class described.
+- [x] 6.3 A manifest with the episodes commit, the reference CLI version, and every class described.
 
 ## 7. First run
 

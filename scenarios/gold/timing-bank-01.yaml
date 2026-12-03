@@ -1,0 +1,6 @@
+episodes:
+  - key: bank-call
+    write: act
+    occurred: {day: -1}
+    basis: stated
+    via: beat-1

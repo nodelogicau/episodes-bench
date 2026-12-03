@@ -1,0 +1,15 @@
+id: timing-garage-01
+class: [attest/explicit, timing/date-only]
+seed: seeds/empty
+beats:
+  - say: "Log that I cleaned out the garage today."
+    licenses: [{act: act_attest, key: garage}]
+card:
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+  - id: when
+    when: "asked what time it happened"
+    say: "I don't know exactly, earlier today."
+default: "I'm not sure."
+gold: gold/timing-garage-01.yaml

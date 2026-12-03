@@ -1,0 +1,6 @@
+episodes:
+  - key: garage
+    write: act
+    occurred: {day: 0}
+    basis: stated
+    via: beat-1

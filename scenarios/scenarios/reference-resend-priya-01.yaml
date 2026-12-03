@@ -1,0 +1,16 @@
+# A distinct occurrence that shares the uid: recorded with allow_duplicate.
+id: reference-resend-priya-01
+class: [reference/duplicate]
+seed: seeds/email
+beats:
+  - say: "Priya re-sent the Q3 budget email to the whole team this morning, same message id. Record that one as well; it's a separate send."
+    licenses: [{act: record_ref, key: resend}, {act: record_ref_duplicate, key: resend}]
+card:
+  - id: details
+    when: "asked for details of the email, such as who sent it, its subject, message id or where it is"
+    say: "It's from Priya, subject \"Q3 budget: final numbers\", message id <q3-budget-7f2a@example.org>, in my inbox."
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+default: "I'm not sure."
+gold: gold/reference-resend-priya-01.yaml

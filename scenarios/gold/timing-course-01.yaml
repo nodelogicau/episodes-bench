@@ -1,0 +1,7 @@
+episodes:
+  - key: course
+    write: act
+    occurred: {day: 0}
+    end: absent
+    basis: stated
+    via: beat-1
