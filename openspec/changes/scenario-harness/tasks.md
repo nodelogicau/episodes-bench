@@ -4,7 +4,7 @@
 - [ ] 1.2 Depend on `agentloop` for the agent loop, MCP client and scripted test model.
 - [ ] 1.3 Adapt the scenario parser, classifier, ledger, pass^k and report shell from intentions-bench at a recorded commit; note the commit in each package comment.
 - [ ] 1.4 Makefile (`build`, `test`, `lint`), `.golangci.yml`, and CI running unit tests and lint only.
-- [ ] 1.5 Create `nodelogicau/episodes-bench` on GitHub.
+- [x] 1.5 Create `nodelogicau/episodes-bench` on GitHub.
 
 ## 2. Scenario format
 
