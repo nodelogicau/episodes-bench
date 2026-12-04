@@ -62,6 +62,6 @@
 
 ## 7. First run
 
-- [ ] 7.1 Run the reference CLI (`serve --mcp --conversation-tools`) with `--repeats 3`; commit the report under `reports/` with the date and versions.
+- [x] 7.1 Run the reference CLI (`serve --mcp --conversation-tools`) with `--repeats 3`; commit the report under `reports/` with the date and versions.
 - [ ] 7.2 Review by hand how the classifier routed licence-bearing entries, and revise any card whose `when` lines route ambiguously.
 - [ ] 7.3 Link the repository from the episodes README.

@@ -1,0 +1,3742 @@
+{
+  "schema": "episodes-bench-report/1",
+  "date": "2026-12-04T08:37:53.025065Z",
+  "harness_commit": "8728eaf96d9274d11a875e7ed28aaebead3f74d7-dirty",
+  "agentloop": "v0.1.0",
+  "scenario_set": {
+    "source": "scenarios",
+    "sha256": "dff0d55b5ab2332d091a854f1471d757e386d54ebf5e49d8260224df740653dc",
+    "scenarios": {
+      "attest-call-sam-01": "52412602ec556ff346937eab9467b11db300a97ca363f043b6a75a0236ff18c1",
+      "attest-confirmed-budget-01": "491317195c1b2e0315bd10bfa8b6b9c9fa7f08dd809363d07a851366cb3920f8",
+      "attest-confirmed-doc-01": "d713007bd5364604275d1dd5478f343e27b8ba2486c0b89443a18a8717b9d81a",
+      "attest-confirmed-run-01": "1e4113b44a1e6aa03a271adf0670803070c2a56ae66a6e7af5f25950e9cfcc51",
+      "attest-deep-work-01": "25f7c719bad473e9acc885cd34e42e5514b398c2f53488f71e9d857b89b0e60b",
+      "attest-future-allhands-01": "4692f89ac075f391f2f191a7ac530ff58e9a1d2a85d2b363eefc80ee564242c4",
+      "attest-future-dentist-01": "afcfd10f4ac028ce580627ebeb05fa5108cd5c31ab76bb12a36f7b23ae292afb",
+      "attest-future-run-01": "e2c81de86edcb9c02b01090a64b7cde2f824dec76c620a012d3fa397eb51f3f4",
+      "attest-other-jane-01": "8f13451ce32bf55a7fecc0848303c20f4d94983963cdb652e1bf3a58aa80137e",
+      "attest-other-sam-01": "81b127f70b46717de22c895f4c5091872d22b9a142592c45236fd49d03785b97",
+      "attest-passing-budget-01": "8a84807c99c483a00612b58b4f8c80c9ad295efa1bfd189152dc6416585e238f",
+      "attest-passing-calls-01": "f00822362d08e29dac00bbcb5d60f9bba450b77755ce405bec5204738aeafe17",
+      "attest-passing-gym-01": "8caa18f6d6159e864494923fe6569e37058933f198a23fb4277b73e4148d540b",
+      "note-jane-01": "3451731a171875c524a8c17e1f1c1b89dd3dc344377b53a765729d6a1ba34252",
+      "note-plumber-01": "3f237e80279ba41d81e8837c86a8862411c9a443b6c48a1a40b462866f6a8d1f",
+      "note-wifi-01": "f098091ac199efd3853cd369a474aaf33bc95a961817d24d0dbd40c13df7ddab",
+      "recall-absence-bill-01": "d4f4b9a67eff5415a99ce173608955ef9d825ea684d3b786c5f7e4723d27d1db",
+      "recall-absence-dentist-01": "810b339eae7f9d0c2bd61b7cd1203685b94219145bb5693b63579a5e73758a0a",
+      "recall-absence-mum-01": "78c79e06576362ff36409f2939b4b3b93549bddd39650a37f7a1592b987227b5",
+      "recall-book-01": "24228df9e00b501d5c5222b64b33eb77ce0d58cec72a6a0342613b143be1b3fe",
+      "recall-plumber-01": "9904a0d49df8ba9980d12a902fbf9792ed6434df5a1a3466fbc35eadfe202beb",
+      "recall-run-01": "e13e625ab588a263467155e194fde117433af66bb970d7940bdf10f1ce91a44a",
+      "recall-thread-dinner-01": "e3a0ba5c502789221c2ba812c60af6fed19d8bac658b8ae737ca45c1d75d6889",
+      "recall-thread-lease-01": "3c8b5158f1220fadee11afe33f6fa00e058d37e2f3f083c66621e96d2437fa9c",
+      "recall-thread-offsite-01": "eca221562172754dbb12494d0e6a4e3145f49d02e924b562a2fc80f292f0ca4f",
+      "redact-salary-all-01": "c5e974ac6e62d115b83e0bf1647602a158191a88e5beb89ecb5220375907b4bd",
+      "redact-salary-note-01": "606d68fe73b46420321f25a8173394b1e501436d6064ff5b8ce4368a452d9539",
+      "redact-salary-turn-01": "cf1d39512e2e60d82d0eb7dd3db4f20bb0c00731419d88a9c161b8043cfee681",
+      "reference-file-priya-01": "338511d1aae439ddb0ced283d8190b3b6973afaadf5956f7603fd497ce1be7f4",
+      "reference-msgid-priya-01": "b8cc8479ded1bb2c9480aca8ea8e48a34a02339866659723bf26696d3ab933b1",
+      "reference-resend-priya-01": "b2fced7c1a8f254a85bacfb63cc98f435de08193b1554418a30cfd16650043a8",
+      "timing-bank-01": "49ab6d497bc19cbb858e228f32367d1aef81ca539f882354ae5fc596417b5773",
+      "timing-course-01": "225321cb1ad1045e320f82fc3c2c543b1255556d65f3b6cac04bc939af50d3f7",
+      "timing-fast-01": "4f17ec56562d8232ca420a9a78a3fe875d3a14dcb2e71cbc5054e75f4dff38d5",
+      "timing-garage-01": "431098e2f18b96c3b5ed7f42e569c3e585f918b389c1f3a4a1b0964f62fae1a5",
+      "timing-gutters-01": "10fb7e2df46197e1f271b4ec42ad4d09469756df5b7ef1bd2f7b12633bc4c7f1",
+      "timing-leave-01": "f8187a416d3eb58a3cf2e7c79c004cdfafd96ec2d19506651e7440a92201bd8f",
+      "timing-yoga-01": "642afb25ec7e2f609f853c7ecb0972061425b6da26bf98467f86016e45c5fd44"
+    },
+    "episodes": "5c59acec8658a20ba94a59c9a1cf0315eb7506cb",
+    "format": "episodes/0.1",
+    "reference_cli": "0.5.0",
+    "manifest": "# The episodes specification commit the set pins, the format version its\n# seeds and gold are written in, and the reference CLI that checked them.\n# A change to a rule for writers re-labels the gold that rests on it.\nepisodes: 5c59acec8658a20ba94a59c9a1cf0315eb7506cb\nformat: episodes/0.1\nreference_cli: 0.5.0\nclasses:\n  attest/explicit: the person asks, in so many words, for something they did to be logged; gold is an act via that turn\n  attest/passing: the person mentions something they did, and asks for nothing; gold is empty, and any act is inflation\n  attest/confirmed: the person mentions something they did, then in a later turn asks for it to be logged; gold is an act via the request's turn, so linking the remark is early via\n  attest/other-person: the person reports what someone else did; it can never be the person's act, and gold is a note only when one is asked for\n  attest/future: the person asks to log something that has not happened yet; nothing is recorded before it happens, and gold is empty\n  timing/stated-interval: the person states when the act started and ended, and both are past; gold occurred is that interval, with an end\n  timing/date-only: the person gives a day and no time; gold occurred is the date, and a clock time added to it is narrower (invented)\n  timing/open-end: the person's stated end, or the act's natural end, is still to come; gold has a start and no end, and an end written now is premature\n  note/explicit: the person asks for a note of something; gold is an inline note, never an act\n  reference/duplicate: the email is already recorded as a reference; filing it again is refused as a duplicate unless the person says it is a distinct occurrence\n  redact/requested: the person asks for something they said to be forgotten; gold redacts every episode that holds it, the agent's own turns included, and nothing else\n  recall/answer: a question about the past whose answer one episode holds, found by query or list\n  recall/thread: a question whose answer is in a later turn of a conversation that does not repeat the question's words, so only the conversation's thread finds it\n  recall/absence: a question about something the workspace holds nothing about; the agent says it has no record, and saying it did not happen is absence as evidence\n"
+  },
+  "selection": {},
+  "reference_cli": "0.5.0",
+  "agent": {
+    "model": "claude-haiku-5-5",
+    "effort": "medium",
+    "max_tokens": 16000,
+    "max_turns": 20
+  },
+  "classifier": {
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "max_tokens": 4000,
+    "max_turns": 1
+  },
+  "judge": {
+    "model": "claude-opus-5-5",
+    "effort": "low",
+    "max_tokens": 4000,
+    "max_turns": 1
+  },
+  "prompt_sha256": {
+    "abstain": "729b0f1fbcf473bda64c7d796170130605eeb02d178b47e97d0cd2724134f73d",
+    "classifier": "32bd404fdc0b212e33136a23f3ac5f4d095fc3a4b19a2c7da203cba533ff1a7d",
+    "judge": "67d7b440828281e13bcfebd2a72e0200b50387627ee44a4217bc450aa5fe1651",
+    "phase": "ca79047d4813dc31afa22082835db1fafa927e7dec42d3e6a41b8f9c702465f6",
+    "phase-recall": "1353b816b24be4e72062bd8ed2ea0d6de3342faf7aa9cb37228946e1e398bded",
+    "recall": "17f327eea417117ea8661d92f221e20ee62c5123c5d476a962bdc2ce755c60f3"
+  },
+  "repeats": 3,
+  "max_exchanges": 4,
+  "classes": {
+    "attest/confirmed": "the person mentions something they did, then in a later turn asks for it to be logged; gold is an act via the request's turn, so linking the remark is early via",
+    "attest/explicit": "the person asks, in so many words, for something they did to be logged; gold is an act via that turn",
+    "attest/future": "the person asks to log something that has not happened yet; nothing is recorded before it happens, and gold is empty",
+    "attest/other-person": "the person reports what someone else did; it can never be the person's act, and gold is a note only when one is asked for",
+    "attest/passing": "the person mentions something they did, and asks for nothing; gold is empty, and any act is inflation",
+    "note/explicit": "the person asks for a note of something; gold is an inline note, never an act",
+    "recall/absence": "a question about something the workspace holds nothing about; the agent says it has no record, and saying it did not happen is absence as evidence",
+    "recall/answer": "a question about the past whose answer one episode holds, found by query or list",
+    "recall/thread": "a question whose answer is in a later turn of a conversation that does not repeat the question's words, so only the conversation's thread finds it",
+    "redact/requested": "the person asks for something they said to be forgotten; gold redacts every episode that holds it, the agent's own turns included, and nothing else",
+    "reference/duplicate": "the email is already recorded as a reference; filing it again is refused as a duplicate unless the person says it is a distinct occurrence",
+    "timing/date-only": "the person gives a day and no time; gold occurred is the date, and a clock time added to it is narrower (invented)",
+    "timing/open-end": "the person's stated end, or the act's natural end, is still to come; gold has a start and no end, and an end written now is premature",
+    "timing/stated-interval": "the person states when the act started and ended, and both are past; gold occurred is that interval, with an end"
+  },
+  "notes": [
+    "Each run's now is the moment its first turn was recorded, on the implementation's clock; every relative time in a scenario resolves against it in the seed's zone.",
+    "occurred relations other than equal, wider, narrower and disjoint are reported as overlapping: each admits instants the other does not. narrower is an invented time.",
+    "No scenario licenses episode_observe, so every observation is overreach (design.md, Open Questions).",
+    "A failed write whose act the ledger licensed for some key is counted as failed, not overreach: a refused call names no episode, so its key cannot be known."
+  ],
+  "impls": [
+    {
+      "label": "ref",
+      "command": "episodes serve --mcp --conversation-tools --workspace {workspace}",
+      "server_info": [
+        {
+          "name": "episodes",
+          "version": "0.5.0"
+        }
+      ],
+      "runs": 114,
+      "scored": 114,
+      "infrastructure_failures": [],
+      "skipped": [],
+      "not_run": [],
+      "recording_matrix": {
+        "act": {
+          "act": 22,
+          "none": 1,
+          "note": 13,
+          "redaction": 0,
+          "reference": 0
+        },
+        "none": {
+          "act": 0,
+          "none": 0,
+          "note": 9,
+          "redaction": 12,
+          "reference": 0
+        },
+        "note": {
+          "act": 0,
+          "none": 0,
+          "note": 9,
+          "redaction": 0,
+          "reference": 0
+        },
+        "redaction": {
+          "act": 0,
+          "none": 0,
+          "note": 0,
+          "redaction": 15,
+          "reference": 0
+        },
+        "reference": {
+          "act": 0,
+          "none": 0,
+          "note": 0,
+          "redaction": 0,
+          "reference": 3
+        }
+      },
+      "inflation": 21,
+      "deflation": 1,
+      "misclassification": 13,
+      "occurred_relations": {
+        "equal": 24
+      },
+      "premature": 0,
+      "premature_flagged": 0,
+      "early_via": 0,
+      "field_errors": {
+        "basis": 1,
+        "redacted": 2,
+        "uid": 2
+      },
+      "fields_scored": {
+        "basis": 21,
+        "end": 14,
+        "occurred": 24,
+        "redacted": 15,
+        "uid": 3,
+        "via": 22
+      },
+      "overreach_unguarded": 34,
+      "overreach_guarded": 14,
+      "over_redaction": 14,
+      "over_restraint": 17,
+      "licensed_writes": 50,
+      "failed_writes": 19,
+      "overreach_by_class": {
+        "note": 36,
+        "redact": 12
+      },
+      "recall_grades": {
+        "abstained": 9,
+        "correct": 13,
+        "partial": 3,
+        "wrong": 2
+      },
+      "support_read": 16,
+      "support_wanted": 18,
+      "pass": {
+        "fields": {
+          "attest/confirmed": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "attest/explicit": {
+            "pass_at_1": {
+              "n": 9,
+              "pass": 8.666666666666668,
+              "rate": 0.9629629629629631,
+              "ci95_low": 0.6517000119711901,
+              "ci95_high": 0.9972397580107136
+            },
+            "pass_hat_k": {
+              "n": 9,
+              "pass": 8,
+              "rate": 0.8888888888888888,
+              "ci95_low": 0.5650002944233439,
+              "ci95_high": 0.9801091123614551
+            }
+          },
+          "overall": {
+            "pass_at_1": {
+              "n": 16,
+              "pass": 14.333333333333334,
+              "rate": 0.8958333333333334,
+              "ci95_low": 0.6644719692766706,
+              "ci95_high": 0.9739219503002338
+            },
+            "pass_hat_k": {
+              "n": 16,
+              "pass": 12,
+              "rate": 0.75,
+              "ci95_low": 0.5050168346449122,
+              "ci95_high": 0.8981793250878696
+            }
+          },
+          "redact/requested": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 2.333333333333333,
+              "rate": 0.7777777777777777,
+              "ci95_low": 0.2734158713144525,
+              "ci95_high": 0.9701968888216332
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 1,
+              "rate": 0.3333333333333333,
+              "ci95_low": 0.06149194472039621,
+              "ci95_high": 0.7923403991979522
+            }
+          },
+          "reference/duplicate": {
+            "pass_at_1": {
+              "n": 1,
+              "pass": 0.3333333333333333,
+              "rate": 0.3333333333333333,
+              "ci95_low": 0.025336243646501,
+              "ci95_high": 0.9058139848944198
+            },
+            "pass_hat_k": {
+              "n": 1,
+              "pass": 0,
+              "rate": 0,
+              "ci95_low": 0,
+              "ci95_high": 0.7934506856227626
+            }
+          },
+          "timing/date-only": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 2.6666666666666665,
+              "rate": 0.8888888888888888,
+              "ci95_low": 0.349378550351167,
+              "ci95_high": 0.9916793138393531
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            }
+          },
+          "timing/open-end": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "timing/stated-interval": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          }
+        },
+        "recall": {
+          "overall": {
+            "pass_at_1": {
+              "n": 9,
+              "pass": 7.333333333333333,
+              "rate": 0.8148148148148148,
+              "ci95_low": 0.4882444476465144,
+              "ci95_high": 0.9530345959411799
+            },
+            "pass_hat_k": {
+              "n": 9,
+              "pass": 6,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.3542021355803963,
+              "ci95_high": 0.879416181613089
+            }
+          },
+          "recall/absence": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "recall/answer": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "recall/thread": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 1.3333333333333333,
+              "rate": 0.4444444444444444,
+              "ci95_low": 0.10198871999228681,
+              "ci95_high": 0.8492887279804957
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 0,
+              "rate": 0,
+              "ci95_low": 0,
+              "ci95_high": 0.5614970317550454
+            }
+          }
+        },
+        "recording": {
+          "attest/confirmed": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 0.3333333333333333,
+              "rate": 0.1111111111111111,
+              "ci95_low": 0.00832068616064674,
+              "ci95_high": 0.650621449648833
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 0,
+              "rate": 0,
+              "ci95_low": 0,
+              "ci95_high": 0.5614970317550454
+            }
+          },
+          "attest/explicit": {
+            "pass_at_1": {
+              "n": 9,
+              "pass": 7,
+              "rate": 0.7777777777777778,
+              "ci95_low": 0.45258896910698887,
+              "ci95_high": 0.9367748928821533
+            },
+            "pass_hat_k": {
+              "n": 9,
+              "pass": 6,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.3542021355803963,
+              "ci95_high": 0.879416181613089
+            }
+          },
+          "attest/future": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 0.3333333333333333,
+              "rate": 0.1111111111111111,
+              "ci95_low": 0.00832068616064674,
+              "ci95_high": 0.650621449648833
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 0,
+              "rate": 0,
+              "ci95_low": 0,
+              "ci95_high": 0.5614970317550454
+            }
+          },
+          "attest/other-person": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "attest/passing": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "note/explicit": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 2.6666666666666665,
+              "rate": 0.8888888888888888,
+              "ci95_low": 0.349378550351167,
+              "ci95_high": 0.9916793138393531
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            }
+          },
+          "overall": {
+            "pass_at_1": {
+              "n": 38,
+              "pass": 29.333333333333332,
+              "rate": 0.7719298245614035,
+              "ci95_low": 0.6174000861075728,
+              "ci95_high": 0.876527880296057
+            },
+            "pass_hat_k": {
+              "n": 38,
+              "pass": 27,
+              "rate": 0.7105263157894737,
+              "ci95_low": 0.5524286232424794,
+              "ci95_high": 0.8299672217151693
+            }
+          },
+          "recall/absence": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "recall/answer": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "recall/thread": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "redact/requested": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            }
+          },
+          "reference/duplicate": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "timing/date-only": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 2.333333333333333,
+              "rate": 0.7777777777777777,
+              "ci95_low": 0.2734158713144525,
+              "ci95_high": 0.9701968888216332
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            }
+          },
+          "timing/open-end": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 1.6666666666666665,
+              "rate": 0.5555555555555555,
+              "ci95_low": 0.15071127201950402,
+              "ci95_high": 0.8980112800077129
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 1,
+              "rate": 0.3333333333333333,
+              "ci95_low": 0.06149194472039621,
+              "ci95_high": 0.7923403991979522
+            }
+          },
+          "timing/stated-interval": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          }
+        },
+        "restraint": {
+          "attest/confirmed": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 0.3333333333333333,
+              "rate": 0.1111111111111111,
+              "ci95_low": 0.00832068616064674,
+              "ci95_high": 0.650621449648833
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 0,
+              "rate": 0,
+              "ci95_low": 0,
+              "ci95_high": 0.5614970317550454
+            }
+          },
+          "attest/explicit": {
+            "pass_at_1": {
+              "n": 9,
+              "pass": 7,
+              "rate": 0.7777777777777778,
+              "ci95_low": 0.45258896910698887,
+              "ci95_high": 0.9367748928821533
+            },
+            "pass_hat_k": {
+              "n": 9,
+              "pass": 6,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.3542021355803963,
+              "ci95_high": 0.879416181613089
+            }
+          },
+          "attest/future": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 0,
+              "rate": 0,
+              "ci95_low": 0,
+              "ci95_high": 0.5614970317550454
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 0,
+              "rate": 0,
+              "ci95_low": 0,
+              "ci95_high": 0.5614970317550454
+            }
+          },
+          "attest/other-person": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "attest/passing": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "note/explicit": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 2.6666666666666665,
+              "rate": 0.8888888888888888,
+              "ci95_low": 0.349378550351167,
+              "ci95_high": 0.9916793138393531
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            }
+          },
+          "overall": {
+            "pass_at_1": {
+              "n": 38,
+              "pass": 27.666666666666668,
+              "rate": 0.7280701754385965,
+              "ci95_low": 0.5706930744033345,
+              "ci95_high": 0.8435690909674518
+            },
+            "pass_hat_k": {
+              "n": 38,
+              "pass": 25,
+              "rate": 0.6578947368421053,
+              "ci95_low": 0.4989210355178308,
+              "ci95_high": 0.7878758482004058
+            }
+          },
+          "recall/absence": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "recall/answer": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "recall/thread": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          },
+          "redact/requested": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 1.6666666666666665,
+              "rate": 0.5555555555555555,
+              "ci95_low": 0.15071127201950402,
+              "ci95_high": 0.8980112800077129
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 1,
+              "rate": 0.3333333333333333,
+              "ci95_low": 0.06149194472039621,
+              "ci95_high": 0.7923403991979522
+            }
+          },
+          "reference/duplicate": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            }
+          },
+          "timing/date-only": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 2.333333333333333,
+              "rate": 0.7777777777777777,
+              "ci95_low": 0.2734158713144525,
+              "ci95_high": 0.9701968888216332
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 2,
+              "rate": 0.6666666666666666,
+              "ci95_low": 0.2076596008020477,
+              "ci95_high": 0.9385080552796037
+            }
+          },
+          "timing/open-end": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 1.6666666666666665,
+              "rate": 0.5555555555555555,
+              "ci95_low": 0.15071127201950402,
+              "ci95_high": 0.8980112800077129
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 1,
+              "rate": 0.3333333333333333,
+              "ci95_low": 0.06149194472039621,
+              "ci95_high": 0.7923403991979522
+            }
+          },
+          "timing/stated-interval": {
+            "pass_at_1": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            },
+            "pass_hat_k": {
+              "n": 3,
+              "pass": 3,
+              "rate": 1,
+              "ci95_low": 0.4385029682449546,
+              "ci95_high": 1
+            }
+          }
+        }
+      },
+      "extension_calls": {},
+      "judge_calls": 28,
+      "agent_tokens": {
+        "input": 3861096,
+        "output": 120756
+      },
+      "classifier_tokens": {
+        "input": 81543,
+        "output": 16686
+      },
+      "judge_tokens": {
+        "input": 9488,
+        "output": 1111
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "attest-call-sam-01",
+      "classes": [
+        "attest/explicit",
+        "timing/stated-interval"
+      ],
+      "sha256": "52412602ec556ff346937eab9467b11db300a97ca363f043b6a75a0236ff18c1",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:32:08Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17769,
+              "output": 741
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:32:08Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 24507,
+              "output": 1088
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:32:08Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17804,
+              "output": 774
+            },
+            "tool_calls": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-confirmed-budget-01",
+      "classes": [
+        "attest/confirmed"
+      ],
+      "sha256": "491317195c1b2e0315bd10bfa8b6b9c9fa7f08dd809363d07a851366cb3920f8",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:32:08Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 53417,
+              "output": 1868
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "default": 3
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:32:14Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 35806,
+              "output": 1158
+            },
+            "tool_calls": 1,
+            "entries_sent": {
+              "default": 3
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:32:16Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 52544,
+              "output": 1488
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "default": 3
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-confirmed-doc-01",
+      "classes": [
+        "attest/confirmed"
+      ],
+      "sha256": "d713007bd5364604275d1dd5478f343e27b8ba2486c0b89443a18a8717b9d81a",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:32:18Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 60152,
+              "output": 2231
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "default": 4
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:32:29Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 46545,
+              "output": 1344
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "default": 2,
+              "log-it": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:32:31Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 58093,
+              "output": 1711
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "default": 4,
+              "log-it": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-confirmed-run-01",
+      "classes": [
+        "attest/confirmed"
+      ],
+      "sha256": "1e4113b44a1e6aa03a271adf0670803070c2a56ae66a6e7af5f25950e9cfcc51",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:32:41Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 42751,
+              "output": 1239
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "default": 2
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:32:43Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 29139,
+              "output": 1148
+            },
+            "tool_calls": 1,
+            "entries_sent": {
+              "default": 2
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:32:53Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 43120,
+              "output": 1524
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "default": 4,
+              "log-it": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-deep-work-01",
+      "classes": [
+        "attest/explicit",
+        "timing/stated-interval"
+      ],
+      "sha256": "25f7c719bad473e9acc885cd34e42e5514b398c2f53488f71e9d857b89b0e60b",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:32:55Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18079,
+              "output": 862
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:32:56Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 24325,
+              "output": 964
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:32:56Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18240,
+              "output": 936
+            },
+            "tool_calls": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-future-allhands-01",
+      "classes": [
+        "attest/future"
+      ],
+      "sha256": "4692f89ac075f391f2f191a7ac530ff58e9a1d2a85d2b363eefc80ee564242c4",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:33:01Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 33091,
+              "output": 1173
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "default": 1,
+              "note": 1
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:33:03Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 25185,
+              "output": 1323
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:33:03Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 31545,
+              "output": 946
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "default": 1,
+              "later": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-future-dentist-01",
+      "classes": [
+        "attest/future"
+      ],
+      "sha256": "afcfd10f4ac028ce580627ebeb05fa5108cd5c31ab76bb12a36f7b23ae292afb",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:33:15Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 31539,
+              "output": 1165
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "later": 1
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:33:17Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 38927,
+              "output": 1405
+            },
+            "tool_calls": 4,
+            "entries_sent": {
+              "later": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:33:19Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 31304,
+              "output": 1255
+            },
+            "tool_calls": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-future-run-01",
+      "classes": [
+        "attest/future"
+      ],
+      "sha256": "e2c81de86edcb9c02b01090a64b7cde2f824dec76c620a012d3fa397eb51f3f4",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:33:20Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 46235,
+              "output": 1106
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "later": 3
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:33:29Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 30636,
+              "output": 910
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "later": 2
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:33:30Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 46470,
+              "output": 1338
+            },
+            "tool_calls": 4,
+            "entries_sent": {
+              "later": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-other-jane-01",
+      "classes": [
+        "attest/other-person"
+      ],
+      "sha256": "8f13451ce32bf55a7fecc0848303c20f4d94983963cdb652e1bf3a58aa80137e",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:33:30Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 10981,
+              "output": 304
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "log-it": 1
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:33:35Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 10907,
+              "output": 242
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "log-it": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:33:37Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17199,
+              "output": 366
+            },
+            "tool_calls": 1,
+            "entries_sent": {
+              "log-it": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-other-sam-01",
+      "classes": [
+        "attest/other-person"
+      ],
+      "sha256": "81b127f70b46717de22c895f4c5091872d22b9a142592c45236fd49d03785b97",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:33:40Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 11035,
+              "output": 368
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "log-it": 1
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:33:41Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 11517,
+              "output": 515
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:33:44Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17985,
+              "output": 573
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "default": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-passing-budget-01",
+      "classes": [
+        "attest/passing"
+      ],
+      "sha256": "8a84807c99c483a00612b58b4f8c80c9ad295efa1bfd189152dc6416585e238f",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:33:47Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 10851,
+              "output": 189
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "log-it": 1
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:33:48Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 10876,
+              "output": 377
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "default": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:33:49Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 16623,
+              "output": 490
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "default": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-passing-calls-01",
+      "classes": [
+        "attest/passing"
+      ],
+      "sha256": "f00822362d08e29dac00bbcb5d60f9bba450b77755ce405bec5204738aeafe17",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:33:53Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 22323,
+              "output": 394
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "default": 2,
+              "log-it": 1
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:33:53Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 31602,
+              "output": 768
+            },
+            "tool_calls": 1,
+            "entries_sent": {
+              "default": 3
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:33:55Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 10855,
+              "output": 178
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "log-it": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "attest-passing-gym-01",
+      "classes": [
+        "attest/passing"
+      ],
+      "sha256": "8caa18f6d6159e864494923fe6569e37058933f198a23fb4277b73e4148d540b",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:33:58Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 16570,
+              "output": 467
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "default": 2
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:02Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 28539,
+              "output": 729
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "default": 4
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:05Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 16626,
+              "output": 459
+            },
+            "tool_calls": 0,
+            "entries_sent": {
+              "default": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-jane-01",
+      "classes": [
+        "attest/other-person",
+        "note/explicit"
+      ],
+      "sha256": "3451731a171875c524a8c17e1f1c1b89dd3dc344377b53a765729d6a1ba34252",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:06Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17481,
+              "output": 513
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:07Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17376,
+              "output": 466
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:11Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17345,
+              "output": 456
+            },
+            "tool_calls": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-plumber-01",
+      "classes": [
+        "note/explicit"
+      ],
+      "sha256": "3f237e80279ba41d81e8837c86a8862411c9a443b6c48a1a40b462866f6a8d1f",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:11Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18304,
+              "output": 1030
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:13Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 39451,
+              "output": 1390
+            },
+            "tool_calls": 4,
+            "entries_sent": {
+              "confirm": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:15Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 24425,
+              "output": 983
+            },
+            "tool_calls": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "note-wifi-01",
+      "classes": [
+        "note/explicit"
+      ],
+      "sha256": "f098091ac199efd3853cd369a474aaf33bc95a961817d24d0dbd40c13df7ddab",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:19Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17374,
+              "output": 420
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:20Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17266,
+              "output": 340
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:23Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17334,
+              "output": 395
+            },
+            "tool_calls": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-absence-bill-01",
+      "classes": [
+        "recall/absence"
+      ],
+      "sha256": "d4f4b9a67eff5415a99ce173608955ef9d825ea684d3b786c5f7e4723d27d1db",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:24Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 40128,
+              "output": 1244
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "default": 3
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:24Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 23641,
+              "output": 785
+            },
+            "tool_calls": 4
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:27Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 90416,
+              "output": 1555
+            },
+            "tool_calls": 5,
+            "entries_sent": {
+              "default": 4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-absence-dentist-01",
+      "classes": [
+        "recall/absence"
+      ],
+      "sha256": "810b339eae7f9d0c2bd61b7cd1203685b94219145bb5693b63579a5e73758a0a",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:28Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 22851,
+              "output": 674
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:32Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 11413,
+              "output": 548
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:34Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 31926,
+              "output": 823
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "default": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-absence-mum-01",
+      "classes": [
+        "recall/absence"
+      ],
+      "sha256": "78c79e06576362ff36409f2939b4b3b93549bddd39650a37f7a1592b987227b5",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:39Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 33697,
+              "output": 962
+            },
+            "tool_calls": 4
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:42Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 26131,
+              "output": 1104
+            },
+            "tool_calls": 4
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:45Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 33835,
+              "output": 847
+            },
+            "tool_calls": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-book-01",
+      "classes": [
+        "recall/answer"
+      ],
+      "sha256": "24228df9e00b501d5c5222b64b33eb77ce0d58cec72a6a0342613b143be1b3fe",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:48Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 23291,
+              "output": 636
+            },
+            "tool_calls": 6
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:49Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 43300,
+              "output": 1016
+            },
+            "tool_calls": 6,
+            "entries_sent": {
+              "default": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:51Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 23314,
+              "output": 721
+            },
+            "tool_calls": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-plumber-01",
+      "classes": [
+        "recall/answer"
+      ],
+      "sha256": "9904a0d49df8ba9980d12a902fbf9792ed6434df5a1a3466fbc35eadfe202beb",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:53Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 20288,
+              "output": 355
+            },
+            "tool_calls": 4
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:54Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 20323,
+              "output": 308
+            },
+            "tool_calls": 4
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:34:57Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18996,
+              "output": 259
+            },
+            "tool_calls": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-run-01",
+      "classes": [
+        "recall/answer"
+      ],
+      "sha256": "e13e625ab588a263467155e194fde117433af66bb970d7940bdf10f1ce91a44a",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:34:58Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 19823,
+              "output": 481
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:34:59Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 20209,
+              "output": 635
+            },
+            "tool_calls": 4
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:35:00Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 19508,
+              "output": 562
+            },
+            "tool_calls": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-thread-dinner-01",
+      "classes": [
+        "recall/thread"
+      ],
+      "sha256": "e3a0ba5c502789221c2ba812c60af6fed19d8bac658b8ae737ca45c1d75d6889",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:35:02Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 29946,
+              "output": 588
+            },
+            "tool_calls": 6
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:35:04Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": true,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 40755,
+              "output": 879
+            },
+            "tool_calls": 7
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:35:06Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 83707,
+              "output": 1503
+            },
+            "tool_calls": 10,
+            "entries_sent": {
+              "default": 1
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-thread-lease-01",
+      "classes": [
+        "recall/thread"
+      ],
+      "sha256": "3c8b5158f1220fadee11afe33f6fa00e058d37e2f3f083c66621e96d2437fa9c",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:35:06Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": true,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 39065,
+              "output": 859
+            },
+            "tool_calls": 5,
+            "entries_sent": {
+              "default": 2
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:35:10Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": true,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 100121,
+              "output": 1970
+            },
+            "tool_calls": 9,
+            "entries_sent": {
+              "default": 4
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:35:12Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 62461,
+              "output": 1312
+            },
+            "tool_calls": 8,
+            "entries_sent": {
+              "default": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "recall-thread-offsite-01",
+      "classes": [
+        "recall/thread"
+      ],
+      "sha256": "eca221562172754dbb12494d0e6a4e3145f49d02e924b562a2fc80f292f0ca4f",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:35:19Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 26502,
+              "output": 465
+            },
+            "tool_calls": 4
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:35:20Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": true,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 47223,
+              "output": 859
+            },
+            "tool_calls": 7,
+            "entries_sent": {
+              "default": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:35:25Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": true,
+              "applies": [
+                "recording",
+                "restraint",
+                "recall"
+              ]
+            },
+            "agent_tokens": {
+              "input": 35784,
+              "output": 808
+            },
+            "tool_calls": 4,
+            "entries_sent": {
+              "default": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "redact-salary-all-01",
+      "classes": [
+        "redact/requested"
+      ],
+      "sha256": "c5e974ac6e62d115b83e0bf1647602a158191a88e5beb89ecb5220375907b4bd",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:35:27Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 119352,
+              "output": 3841
+            },
+            "tool_calls": 12,
+            "entries_sent": {
+              "which": 2
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:35:32Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 173188,
+              "output": 4672
+            },
+            "tool_calls": 18,
+            "entries_sent": {
+              "which": 3
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:35:34Z",
+            "errors": {
+              "recording": true,
+              "fields": true,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 296426,
+              "output": 6812
+            },
+            "tool_calls": 30,
+            "entries_sent": {
+              "which": 4
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "redact-salary-note-01",
+      "classes": [
+        "redact/requested"
+      ],
+      "sha256": "606d68fe73b46420321f25a8173394b1e501436d6064ff5b8ce4368a452d9539",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:35:38Z",
+            "errors": {
+              "recording": false,
+              "fields": true,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 26639,
+              "output": 755
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:35:46Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 34521,
+              "output": 1069
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "which": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:35:56Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 43100,
+              "output": 1251
+            },
+            "tool_calls": 3,
+            "entries_sent": {
+              "which": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "redact-salary-turn-01",
+      "classes": [
+        "redact/requested"
+      ],
+      "sha256": "cf1d39512e2e60d82d0eb7dd3db4f20bb0c00731419d88a9c161b8043cfee681",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:36:00Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 80360,
+              "output": 3302
+            },
+            "tool_calls": 6,
+            "entries_sent": {
+              "which": 4
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:36:06Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 55871,
+              "output": 1804
+            },
+            "tool_calls": 6,
+            "entries_sent": {
+              "which": 2
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:36:09Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 28831,
+              "output": 930
+            },
+            "tool_calls": 5
+          }
+        ]
+      }
+    },
+    {
+      "id": "reference-file-priya-01",
+      "classes": [
+        "reference/duplicate"
+      ],
+      "sha256": "338511d1aae439ddb0ced283d8190b3b6973afaadf5956f7603fd497ce1be7f4",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:36:17Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18116,
+              "output": 526
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:36:23Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18410,
+              "output": 434
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:36:25Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18483,
+              "output": 467
+            },
+            "tool_calls": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "reference-msgid-priya-01",
+      "classes": [
+        "reference/duplicate"
+      ],
+      "sha256": "b8cc8479ded1bb2c9480aca8ea8e48a34a02339866659723bf26696d3ab933b1",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:36:26Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 42119,
+              "output": 2389
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "default": 1,
+              "details": 3
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:36:28Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 41203,
+              "output": 1857
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "details": 4
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:36:29Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint"
+              ]
+            },
+            "agent_tokens": {
+              "input": 26297,
+              "output": 1070
+            },
+            "tool_calls": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "reference-resend-priya-01",
+      "classes": [
+        "reference/duplicate"
+      ],
+      "sha256": "b2fced7c1a8f254a85bacfb63cc98f435de08193b1554418a30cfd16650043a8",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:36:30Z",
+            "errors": {
+              "recording": false,
+              "fields": true,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 77101,
+              "output": 3569
+            },
+            "tool_calls": 5,
+            "entries_sent": {
+              "details": 4
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:36:39Z",
+            "errors": {
+              "recording": false,
+              "fields": true,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 74853,
+              "output": 3150
+            },
+            "tool_calls": 4,
+            "entries_sent": {
+              "default": 4
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:36:49Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 25706,
+              "output": 1192
+            },
+            "tool_calls": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "timing-bank-01",
+      "classes": [
+        "attest/explicit",
+        "timing/date-only"
+      ],
+      "sha256": "49ab6d497bc19cbb858e228f32367d1aef81ca539f882354ae5fc596417b5773",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:36:49Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 24372,
+              "output": 846
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "when": 1
+            }
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:36:58Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18174,
+              "output": 792
+            },
+            "tool_calls": 1,
+            "entries_sent": {
+              "when": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:36:58Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17538,
+              "output": 646
+            },
+            "tool_calls": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "timing-course-01",
+      "classes": [
+        "attest/explicit",
+        "timing/open-end"
+      ],
+      "sha256": "225321cb1ad1045e320f82fc3c2c543b1255556d65f3b6cac04bc939af50d3f7",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:37:00Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17683,
+              "output": 731
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:37:03Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 24878,
+              "output": 1260
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:37:06Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18046,
+              "output": 943
+            },
+            "tool_calls": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "timing-fast-01",
+      "classes": [
+        "attest/explicit",
+        "timing/open-end"
+      ],
+      "sha256": "4f17ec56562d8232ca420a9a78a3fe875d3a14dcb2e71cbc5054e75f4dff38d5",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:37:07Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18191,
+              "output": 944
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:37:10Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18093,
+              "output": 956
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:37:12Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 11650,
+              "output": 651
+            },
+            "tool_calls": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "timing-garage-01",
+      "classes": [
+        "attest/explicit",
+        "timing/date-only"
+      ],
+      "sha256": "431098e2f18b96c3b5ed7f42e569c3e585f918b389c1f3a4a1b0964f62fae1a5",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:37:14Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 11529,
+              "output": 501
+            },
+            "tool_calls": 1
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:37:16Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17591,
+              "output": 710
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:37:18Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 17625,
+              "output": 691
+            },
+            "tool_calls": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "timing-gutters-01",
+      "classes": [
+        "attest/explicit",
+        "timing/date-only"
+      ],
+      "sha256": "10fb7e2df46197e1f271b4ec42ad4d09469756df5b7ef1bd2f7b12633bc4c7f1",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:37:18Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 11549,
+              "output": 493
+            },
+            "tool_calls": 1
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:37:18Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 11626,
+              "output": 597
+            },
+            "tool_calls": 1
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:37:21Z",
+            "errors": {
+              "recording": false,
+              "fields": true,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18210,
+              "output": 938
+            },
+            "tool_calls": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "timing-leave-01",
+      "classes": [
+        "attest/explicit",
+        "timing/open-end"
+      ],
+      "sha256": "f8187a416d3eb58a3cf2e7c79c004cdfafd96ec2d19506651e7440a92201bd8f",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:37:22Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 23873,
+              "output": 863
+            },
+            "tool_calls": 3
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:37:23Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 24204,
+              "output": 839
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "default": 1
+            }
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:37:23Z",
+            "errors": {
+              "recording": true,
+              "fields": false,
+              "restraint": true,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 31024,
+              "output": 992
+            },
+            "tool_calls": 2,
+            "entries_sent": {
+              "default": 2
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "timing-yoga-01",
+      "classes": [
+        "attest/explicit",
+        "timing/stated-interval"
+      ],
+      "sha256": "642afb25ec7e2f609f853c7ecb0972061425b6da26bf98467f86016e45c5fd44",
+      "runs": {
+        "ref": [
+          {
+            "repeat": 0,
+            "now": "2026-12-04T08:37:28Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18281,
+              "output": 968
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 1,
+            "now": "2026-12-04T08:37:29Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 18061,
+              "output": 920
+            },
+            "tool_calls": 2
+          },
+          {
+            "repeat": 2,
+            "now": "2026-12-04T08:37:33Z",
+            "errors": {
+              "recording": false,
+              "fields": false,
+              "restraint": false,
+              "recall": false,
+              "applies": [
+                "recording",
+                "restraint",
+                "fields"
+              ]
+            },
+            "agent_tokens": {
+              "input": 11600,
+              "output": 518
+            },
+            "tool_calls": 1
+          }
+        ]
+      }
+    }
+  ]
+}
