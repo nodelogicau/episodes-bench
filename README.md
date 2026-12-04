@@ -2,8 +2,11 @@
 
 Benchmarks for implementations of the [Episodes Format](https://github.com/nodelogicau/episodes).
 
-> **Status: harness and scenarios in place; no report yet.** The first change, the scenario
-> harness, is in [`openspec/changes/scenario-harness/`](openspec/changes/scenario-harness/).
+> **Status: first run reported.** The harness and 38 scenarios are in place; the first report,
+> episodes-cli 0.5.0 with a Haiku 5.5 agent, is in
+> [`reports/2026-12-04-episodes-0.5.0-haiku-5-5/`](reports/2026-12-04-episodes-0.5.0-haiku-5-5/report.md).
+> The requirements are in [`openspec/specs/`](openspec/specs/); the design is in the archived
+> change, [`openspec/changes/archive/2026-12-04-scenario-harness/`](openspec/changes/archive/2026-12-04-scenario-harness/).
 
 Like [particulars-bench](https://github.com/nodelogicau/particulars-bench) and
 [intentions-bench](https://github.com/nodelogicau/intentions-bench), this measures a
