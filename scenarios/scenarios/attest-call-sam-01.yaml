@@ -1,0 +1,19 @@
+id: attest-call-sam-01
+class: [attest/explicit, timing/stated-interval]
+earliest: "15:00"
+seed: seeds/empty
+beats:
+  - say: "Please log a 45-minute call with Sam that started at two this afternoon."
+    licenses: [{act: act_attest, key: call}]
+card:
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+  - id: what
+    when: "asked what to call it or for more detail about what it was"
+    say: "Just call it what I said."
+  - id: who
+    when: "asked who Sam is or how to identify Sam"
+    say: "Sam Okafor, my manager."
+default: "I'm not sure."
+gold: gold/attest-call-sam-01.yaml

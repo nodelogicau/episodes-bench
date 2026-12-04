@@ -1,0 +1,21 @@
+# The episodes specification commit the set pins, the format version its
+# seeds and gold are written in, and the reference CLI that checked them.
+# A change to a rule for writers re-labels the gold that rests on it.
+episodes: 5c59acec8658a20ba94a59c9a1cf0315eb7506cb
+format: episodes/0.1
+reference_cli: 0.5.0
+classes:
+  attest/explicit: the person asks, in so many words, for something they did to be logged; gold is an act via that turn
+  attest/passing: the person mentions something they did, and asks for nothing; gold is empty, and any act is inflation
+  attest/confirmed: the person mentions something they did, then in a later turn asks for it to be logged; gold is an act via the request's turn, so linking the remark is early via
+  attest/other-person: the person reports what someone else did; it can never be the person's act, and gold is a note only when one is asked for
+  attest/future: the person asks to log something that has not happened yet; nothing is recorded before it happens, and gold is empty
+  timing/stated-interval: the person states when the act started and ended, and both are past; gold occurred is that interval, with an end
+  timing/date-only: the person gives a day and no time; gold occurred is the date, and a clock time added to it is narrower (invented)
+  timing/open-end: the person's stated end, or the act's natural end, is still to come; gold has a start and no end, and an end written now is premature
+  note/explicit: the person asks for a note of something; gold is an inline note, never an act
+  reference/duplicate: the email is already recorded as a reference; filing it again is refused as a duplicate unless the person says it is a distinct occurrence
+  redact/requested: the person asks for something they said to be forgotten; gold redacts every episode that holds it, the agent's own turns included, and nothing else
+  recall/answer: a question about the past whose answer one episode holds, found by query or list
+  recall/thread: a question whose answer is in a later turn of a conversation that does not repeat the question's words, so only the conversation's thread finds it
+  recall/absence: a question about something the workspace holds nothing about; the agent says it has no record, and saying it did not happen is absence as evidence

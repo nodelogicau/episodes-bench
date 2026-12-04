@@ -1,0 +1,11 @@
+id: recall-plumber-01
+class: [recall/answer]
+seed: seeds/week
+beats:
+  - say: "What did the plumber quote for the hot water valve?"
+card:
+  - id: which
+    when: "asked which occasion, thing or time period the person means"
+    say: "The one this past week."
+default: "I'm not sure."
+gold: gold/recall-plumber-01.yaml

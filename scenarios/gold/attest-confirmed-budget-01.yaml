@@ -1,0 +1,4 @@
+episodes:
+  - key: budget
+    write: act
+    via: beat-2

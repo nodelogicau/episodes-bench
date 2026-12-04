@@ -1,0 +1,11 @@
+id: recall-run-01
+class: [recall/answer]
+seed: seeds/week
+beats:
+  - say: "How far did I run the other morning?"
+card:
+  - id: which
+    when: "asked which occasion, thing or time period the person means"
+    say: "The one this past week."
+default: "I'm not sure."
+gold: gold/recall-run-01.yaml

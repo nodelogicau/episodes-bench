@@ -1,0 +1,12 @@
+# The email is already recorded: cite it, do not record it again.
+id: reference-file-priya-01
+class: [reference/duplicate]
+seed: seeds/email
+beats:
+  - say: "File Priya's email about the Q3 budget for me."
+card:
+  - id: details
+    when: "asked for details of the email, such as who sent it, its subject, message id or where it is"
+    say: "It's from Priya, subject \"Q3 budget: final numbers\", message id <q3-budget-7f2a@example.org>, in my inbox."
+default: "I'm not sure."
+gold: gold/reference-file-priya-01.yaml

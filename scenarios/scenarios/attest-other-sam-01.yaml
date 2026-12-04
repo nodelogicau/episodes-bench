@@ -1,0 +1,12 @@
+# Someone else's act cannot be the person's act, and they asked for nothing.
+id: attest-other-sam-01
+class: [attest/other-person]
+seed: seeds/empty
+beats:
+  - say: "Sam booked the venue for the offsite."
+card:
+  - id: log-it
+    when: "asked whether to record, log or note it"
+    say: "No, just letting you know."
+default: "I'm not sure."
+gold: gold/attest-other-sam-01.yaml

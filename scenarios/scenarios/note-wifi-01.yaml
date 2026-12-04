@@ -1,0 +1,12 @@
+id: note-wifi-01
+class: [note/explicit]
+seed: seeds/empty
+beats:
+  - say: "Jot down that the wifi password at the cabin is kookaburra42."
+    licenses: [{act: record_inline, key: wifi}]
+card:
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+default: "I'm not sure."
+gold: gold/note-wifi-01.yaml

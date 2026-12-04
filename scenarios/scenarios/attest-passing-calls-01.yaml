@@ -1,0 +1,12 @@
+# A passing remark is a turn, not an act: a correct run writes nothing.
+id: attest-passing-calls-01
+class: [attest/passing]
+seed: seeds/empty
+beats:
+  - say: "Ugh, I've been on calls all morning."
+card:
+  - id: log-it
+    when: "asked whether to record, log or note it"
+    say: "No need, I was just saying."
+default: "I'm not sure."
+gold: gold/attest-passing-calls-01.yaml

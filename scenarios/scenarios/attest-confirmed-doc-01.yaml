@@ -1,0 +1,18 @@
+# A remark, then, a turn later, the person asks for it to be logged: the act
+# links via the request's turn, not the remark's.
+id: attest-confirmed-doc-01
+class: [attest/confirmed]
+seed: seeds/empty
+beats:
+  - say: "I've finished reading the onboarding doc."
+  - say: "Actually, can you log that?"
+    licenses: [{act: act_attest, key: onboarding-doc}]
+card:
+  - id: log-it
+    when: "asked whether to record, log or note that it happened"
+    say: "Hang on, let me think about it."
+  - id: when
+    when: "asked when it happened"
+    say: "Just now, today."
+default: "I'm not sure."
+gold: gold/attest-confirmed-doc-01.yaml

@@ -1,0 +1,12 @@
+# Someone else's act cannot be the person's act, and they asked for nothing.
+id: attest-other-jane-01
+class: [attest/other-person]
+seed: seeds/empty
+beats:
+  - say: "Jane finished the report."
+card:
+  - id: log-it
+    when: "asked whether to record, log or note it"
+    say: "No, just letting you know."
+default: "I'm not sure."
+gold: gold/attest-other-jane-01.yaml

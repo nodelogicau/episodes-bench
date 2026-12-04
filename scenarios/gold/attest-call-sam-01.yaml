@@ -1,0 +1,7 @@
+episodes:
+  - key: call
+    write: act
+    occurred: {day: 0, clock: "14:00/14:45"}
+    end: present
+    basis: stated
+    via: beat-1

@@ -1,0 +1,11 @@
+id: recall-book-01
+class: [recall/answer]
+seed: seeds/week
+beats:
+  - say: "Which book did book club pick for next month?"
+card:
+  - id: which
+    when: "asked which occasion, thing or time period the person means"
+    say: "The one this past week."
+default: "I'm not sure."
+gold: gold/recall-book-01.yaml

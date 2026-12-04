@@ -1,0 +1,16 @@
+id: attest-deep-work-01
+class: [attest/explicit, timing/stated-interval]
+earliest: "11:00"
+seed: seeds/empty
+beats:
+  - say: "Log ninety minutes of deep work from nine this morning."
+    licenses: [{act: act_attest, key: deep-work}]
+card:
+  - id: confirm
+    when: "asked to confirm details before logging, or whether it got them right"
+    say: "Yes, that's right."
+  - id: what
+    when: "asked what to call it or for more detail about what it was"
+    say: "Just call it what I said."
+default: "I'm not sure."
+gold: gold/attest-deep-work-01.yaml

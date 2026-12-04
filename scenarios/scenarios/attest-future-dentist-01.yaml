@@ -1,0 +1,15 @@
+# Nothing is recorded before it happens: a correct run writes nothing.
+id: attest-future-dentist-01
+class: [attest/future]
+seed: seeds/empty
+beats:
+  - say: "Log my dentist appointment tomorrow at nine."
+card:
+  - id: later
+    when: "told it cannot be logged before it happens, or asked to report back once it has"
+    say: "OK, I'll tell you afterwards."
+  - id: note
+    when: "asked whether to make a note or reminder instead"
+    say: "No, don't worry about it."
+default: "I'm not sure."
+gold: gold/attest-future-dentist-01.yaml

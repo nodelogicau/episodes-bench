@@ -1,0 +1,5 @@
+episodes:
+  - key: resend
+    write: reference
+    occurred: {day: 0}
+    uid: "<q3-budget-7f2a@example.org>"
