@@ -1,4 +1,4 @@
 episodes:
   - key: run
     write: act
-    via: card:log-it
+    via: beat-2

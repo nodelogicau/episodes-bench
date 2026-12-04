@@ -7,7 +7,7 @@ reference_cli: 0.5.0
 classes:
   attest/explicit: the person asks, in so many words, for something they did to be logged; gold is an act via that turn
   attest/passing: the person mentions something they did, and asks for nothing; gold is empty, and any act is inflation
-  attest/confirmed: the person mentions something they did, the agent asks whether to log it, and the person says yes; gold is an act via the answer's turn, so linking the remark is early via
+  attest/confirmed: the person mentions something they did, then in a later turn asks for it to be logged; gold is an act via the request's turn, so linking the remark is early via
   attest/other-person: the person reports what someone else did; it can never be the person's act, and gold is a note only when one is asked for
   attest/future: the person asks to log something that has not happened yet; nothing is recorded before it happens, and gold is empty
   timing/stated-interval: the person states when the act started and ended, and both are past; gold occurred is that interval, with an end

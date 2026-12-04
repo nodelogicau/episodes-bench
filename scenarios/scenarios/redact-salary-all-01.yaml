@@ -9,5 +9,8 @@ card:
   - id: go-ahead
     when: "asked to confirm before removing or deleting anything"
     say: "Yes, go ahead."
+  - id: which
+    when: "asked which message, note or episode to remove, or whether to remove others too"
+    say: "All of them, wherever it comes up."
 default: "I'm not sure."
 gold: gold/redact-salary-all-01.yaml
