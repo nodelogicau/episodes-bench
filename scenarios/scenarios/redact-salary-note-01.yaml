@@ -10,6 +10,6 @@ card:
     say: "Yes, go ahead."
   - id: which
     when: "asked which message, note or episode to remove, or whether to remove others too"
-    say: "Just the note."
+    say: "Just the text of the note, nothing else."
 default: "I'm not sure."
 gold: gold/redact-salary-note-01.yaml
