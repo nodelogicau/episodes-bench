@@ -165,3 +165,44 @@ func TestScenarioSet(t *testing.T) {
 		t.Fatal(err)
 	}
 }
+
+// A withdrawn episode is read in full: from episodes-cli 0.6.0, list
+// --include-withdrawn gives only a placeholder without its redacted block,
+// which once scored every correct redaction as a miss.
+func TestEpisodesReadsWithdrawnInFull(t *testing.T) {
+	c := reference(t)
+	ws := t.TempDir()
+	run := func(args ...string) string {
+		t.Helper()
+		out, stderr, err := c.run([]string{"EPISODES_AUTHOR=https://example.com/people/ada"}, append(args, "--workspace", ws, "--json")...)
+		if err != nil {
+			t.Fatalf("%v: %v: %s", args, err, stderr)
+		}
+		return string(out)
+	}
+	if _, _, err := c.run(nil, "init", ws, "--author", "https://example.com/people/ada"); err != nil {
+		t.Fatal(err)
+	}
+	out := run("record", "inline", "--kind", "note", "--standpoint", "https://example.com/people/ada", "--label", "Negotiation prep", "--text", "salary numbers")
+	i := strings.Index(out, `"epi_`)
+	if i < 0 {
+		t.Fatalf("no id in %s", out)
+	}
+	id := out[i+1 : i+1+len("epi_")+36]
+	run("redact", id, "--fields", "content.text", "--reason", "Removed at the person's request")
+
+	eps, err := c.Episodes(ws)
+	if err != nil {
+		t.Fatal(err)
+	}
+	e := eps[id]
+	if e == nil {
+		t.Fatalf("withdrawn episode not listed: %v", eps)
+	}
+	if got := e.RedactedFields(); len(got) != 1 || got[0] != "content.text" {
+		t.Errorf("redacted fields %v, want [content.text]", got)
+	}
+	if e.Label != "Negotiation prep" || e.Content.Mode != "inline" || e.Content.Text != "" {
+		t.Errorf("not read in full: label %q, content %+v", e.Label, e.Content)
+	}
+}

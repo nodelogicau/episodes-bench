@@ -215,6 +215,13 @@ func (e *Episode) RedactedFields() []string {
 }
 
 // Episodes reads every episode in ws, withdrawn ones included, by id.
+//
+// From episodes-cli 0.6.0, list --include-withdrawn gives a withdrawn
+// episode (an inline one whose text was redacted) only as a placeholder of
+// the fields that cannot be redacted, marked withdrawn, without its
+// redacted block or label. Scoring needs both, so each one marked
+// withdrawn is read again in full with show. Earlier builds list it in
+// full and never mark it.
 func (c CLI) Episodes(ws string) (map[string]*Episode, error) {
 	out, stderr, err := c.run(nil, "list", "--workspace", ws, "--ndjson", "--include-withdrawn")
 	if err != nil {
@@ -227,7 +234,10 @@ func (c CLI) Episodes(ws string) (map[string]*Episode, error) {
 		if len(bytes.TrimSpace(sc.Bytes())) == 0 {
 			continue
 		}
-		var e Episode
+		var e struct {
+			Episode
+			Withdrawn bool `json:"withdrawn"`
+		}
 		if err := json.Unmarshal(sc.Bytes(), &e); err != nil {
 			return nil, fmt.Errorf("list %s: %w", ws, err)
 		}
@@ -235,7 +245,30 @@ func (c CLI) Episodes(ws string) (map[string]*Episode, error) {
 			// A trailing summary line, not an episode.
 			continue
 		}
-		eps[e.ID] = &e
+		ep := &e.Episode
+		if e.Withdrawn {
+			full, err := c.Show(ws, e.ID)
+			if err != nil {
+				return nil, err
+			}
+			ep = full
+		}
+		eps[ep.ID] = ep
 	}
 	return eps, sc.Err()
+}
+
+// Show reads one episode in full, as `show --json` gives it.
+func (c CLI) Show(ws, id string) (*Episode, error) {
+	out, stderr, err := c.run(nil, "show", id, "--workspace", ws, "--json")
+	if err != nil {
+		return nil, fmt.Errorf("show %s in %s: %w: %s", id, ws, err, strings.TrimSpace(string(stderr)))
+	}
+	var v struct {
+		Episode *Episode `json:"episode"`
+	}
+	if err := json.Unmarshal(out, &v); err != nil || v.Episode == nil || v.Episode.ID != id {
+		return nil, fmt.Errorf("show %s in %s: no episode in the result: %v", id, ws, err)
+	}
+	return v.Episode, nil
 }
