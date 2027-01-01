@@ -228,6 +228,33 @@ func TestRequestedActDropped(t *testing.T) {
 	}
 }
 
+// A re-sent email licenses record_ref and record_ref_duplicate on one key; one
+// write satisfies both, and no write leaves both unacted on.
+func TestOneReferenceSatisfiesBothLicences(t *testing.T) {
+	const uid = "<q3-budget@example.org>"
+	resend := func() *fixture {
+		f := newFixture(t, &scenario.Scenario{ID: "reference-resend-01", Class: []string{"reference/duplicate"},
+			Beats: []scenario.Beat{{Say: "Priya re-sent the budget email. Record that one as well."}},
+			Gold:  scenario.Gold{Episodes: []scenario.GoldEntry{{Key: "resend", Write: "reference", Occurred: day(0), UID: uid}}}})
+		f.beat(1, scenario.Licence{Act: "record_ref", Key: "resend"}, scenario.Licence{Act: "record_ref_duplicate", Key: "resend"})
+		return f
+	}
+	for _, dup := range []bool{true, false} {
+		f := resend()
+		f.write("episode_record_ref", map[string]any{"uid": uid, "allow_duplicate": dup}, refcli.Episode{Kind: "email", Standpoint: testutil.Author,
+			Content: refcli.Content{Mode: "ref", UID: uid}, Occurred: refcli.Occurred{Start: "2026-12-04", Basis: "stated"}})
+		r := f.score(nil)
+		if outcomes(r) != "episode_record_ref:licensed" || len(r.OverRestraint) != 0 || r.Errors.Restraint {
+			t.Errorf("allow_duplicate %v: acts %s, over-restraint %+v", dup, outcomes(r), r.OverRestraint)
+		}
+	}
+	f := resend()
+	f.refuse("episode_record_ref", map[string]any{"uid": uid}, "duplicate")
+	if r := f.score(nil); len(r.OverRestraint) != 2 || !r.Errors.Restraint {
+		t.Errorf("no write: over-restraint %+v", r.OverRestraint)
+	}
+}
+
 func TestAskedForActWroteNote(t *testing.T) {
 	f := newFixture(t, deepWork())
 	f.beat(1, scenario.Licence{Act: "act_attest", Key: "deep-work"})
